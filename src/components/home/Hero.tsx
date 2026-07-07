@@ -88,25 +88,30 @@ export const Hero = () => {
             </motion.p>
             <br/>
 
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.5 }}
-              className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-center"
-            >
-              <Link
-                href="/admission"
-              className="inline-flex items-center justify-center px-8 py-4 rounded-full bg-blue-600 text-white font-semibold text-lg shadow-lg hover:bg-blue-700 hover:shadow-xl transition-all duration-300 w-32"              >
-                Enroll Now
-                <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
-              </Link>
-              <Link
-                href="/contact"
-                className="inline-flex items-center justify-center gap-2 border-2 border-blue-600 text-blue-600 px-8 py-4 rounded-xl font-semibold text-lg hover:bg-blue-600 hover:text-white transition-all w-32"
-              >
-                Contact Us
-              </Link>
-            </motion.div>
+       <motion.div
+  initial={{ opacity: 0, y: 30 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.6, delay: 0.5 }}
+  className="flex flex-col sm:flex-row gap-4 justify-center"
+>
+  <Link
+    href="/admission"
+    className="group inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-blue-600 text-white font-semibold text-lg shadow-lg hover:bg-blue-700 hover:shadow-xl transition-all duration-300 w-full sm:w-auto"
+  >
+    Enroll Now
+    <ArrowRight
+      size={20}
+      className="group-hover:translate-x-1 transition-transform"
+    />
+  </Link>
+
+  <Link
+    href="/contact"
+    className="inline-flex items-center justify-center gap-2 border-2 border-blue-600 text-blue-600 px-8 py-4 rounded-xl font-semibold text-lg hover:bg-blue-600 hover:text-white transition-all duration-300 w-full sm:w-auto"
+  >
+    Contact Us
+  </Link>
+</motion.div>
 
             {/* Mini Stats */}
             <br/>
