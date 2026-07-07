@@ -1,0 +1,13 @@
+export { Hero } from './Hero';
+export { AboutPreview } from './AboutPreview';
+export { CoursesPreview } from './CoursesPreview';
+export { Statistics } from './Statistics';
+export { FacultyPreview } from './FacultyPreview';
+export { WhyChooseUs } from './WhyChooseUs';
+export { Testimonials } from './Testimonials';
+export { FacilitiesPreview } from './FacilitiesPreview';
+export { GalleryPreview } from './GalleryPreview';
+export { ScholarshipSection } from './ScholarshipSection';
+export { LatestNews } from './LatestNews';
+export { CTASection } from './CTASection';
+export { FAQPreview } from './FAQPreview';
