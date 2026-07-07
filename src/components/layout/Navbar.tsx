@@ -193,7 +193,7 @@ after:transition-all
 <button
 
 onClick={()=>setIsOpen(true)}
-style={{ marginRight: '50px' }}
+style={{ marginRight: '55px' }}
 className="
 md:hidden
 p-2 mr-[-12px]
