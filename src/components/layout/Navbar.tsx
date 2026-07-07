@@ -193,10 +193,10 @@ after:transition-all
 <button
 
 onClick={()=>setIsOpen(true)}
-
+style={{ marginRight: '70px' }}
 className="
 md:hidden
-p-2
+p-2 mr-[-12px]
 rounded-lg
 hover:bg-gray-100
 transition
